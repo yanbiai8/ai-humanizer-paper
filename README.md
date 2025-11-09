@@ -148,7 +148,6 @@ A: 支持知网(CNKI)、维普(VIP)、万方(Wanfang)、朱雀等主流平台。
 ## 📞 联系我们
 
 - 🌐 官网: [https://www.yanbiai.com](https://www.yanbiai.com?ly=github)
-- 🔧 降重AI工具: [https://www.yanbiai.com/tools/paper-pass](https://www.yanbiai.com/tools/paper-pass?ly=github)
 
 ---
 
